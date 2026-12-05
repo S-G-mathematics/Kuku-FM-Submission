@@ -1,22 +1,19 @@
-# 🚀 Multi-Agentic Prompt-to-Content (Audio + Video) Generation Pipeline
+# Multi-Agent Audio–Visual Content Generation
 
----
+**Kuku FM project submission**
 
-## 🤖 How Our Solution Automates Content Generation for Kuku FM
+A prototype pipeline that turns a text prompt into a narrated, synchronized audio–visual story. It combines specialized language-model agents with emotion tagging, text-to-speech, audio post-processing, image generation, and video assembly.
 
-Our multi-agentic pipeline provides a comprehensive, fully automated content generation system tailored for Kuku FM’s needs:
+## System overview
 
-- **🔁 End-to-End Workflow:** The entire journey from prompt or idea to final audio-visual output is automated, requiring minimal human intervention. This matches Kuku FM’s vision of scaling content production using generative AI.
-- **👥 Multi-Agent Collaboration:** By leveraging specialized GPT-4 agents for ideation, writing, editing, and fact-checking, the system ensures each piece of content is creative, coherent, and accurate.
-- **🎭 Emotionally-Rich Narration:** Automated emotion tagging with BERT and expressive voice synthesis using Kokoro-82M bring human-like emotion and engagement to each story, elevating listener experience.
-- **🎶 Personalized Audio Editing:** Background music, silence removal, and fade effects are dynamically applied based on detected emotions, ensuring polished and immersive audio quality.
-- **⚡ Rapid Turnaround & Scale:** The pipeline can operate 24/7, generating hundreds or thousands of scripts and corresponding audio episodes daily, supporting Kuku FM’s goal of scalable, personalized content creation.
-- **🖼️ Seamless Visual Integration:** Thumbnails and synchronized visuals are generated automatically, enabling rapid production of engaging audio-visual content for social media and in-app promotion.
-- **💸 Reduced Costs & Faster Time-to-Market:** By automating routine content creation tasks, Kuku FM can significantly reduce reliance on large creative teams while maintaining high content quality and variety.
+| Component | Approach |
+| --- | --- |
+| Script generation | Multi-agent ideation, drafting, editing and review |
+| Narration | BERT-based emotion tagging and Kokoro-82M speech synthesis |
+| Audio processing | Silence removal, background audio, transitions and effects |
+| Visual output | Thumbnail and image generation, timing and video assembly |
 
-Together, these features make our solution a perfect fit for Kuku FM’s mission to use generative AI for scalable, high-quality, and engaging audio content that attracts and retains listeners at scale.
-
----
+The notebooks document the individual stages and example outputs. This is a prototype submission, not evidence of deployment at Kuku FM or measured production throughput.
 
 ![Pipeline Diagram](https://github.com/user-attachments/assets/cea709c7-cd75-4e41-86f7-a7ed76f2de21)
 
